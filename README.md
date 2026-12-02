@@ -1,2 +1,2 @@
-Learning TDD usin go
-This file is for taking notes
+Learn TDD using go
+
